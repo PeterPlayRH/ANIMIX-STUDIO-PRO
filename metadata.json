@@ -1,0 +1,8 @@
+{
+  "name": "Animix Studio Pro",
+  "description": "Estúdio de animação neural Animix. Transforma textos, imagens e vídeos em animações cinematográficas usando Gemini 3 e Veo 3.1.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
